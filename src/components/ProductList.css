@@ -1,0 +1,59 @@
+/* src/pages/ProductList.css */
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.product-table thead {
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.product-table th,
+.product-table td {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid #1f2937;
+}
+
+.product-table th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.product-table tr:hover td {
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.actions-cell {
+  text-align: right;
+}
+
+.btn-small {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.75rem;
+  cursor: pointer;
+  margin-left: 0.35rem;
+}
+
+.btn-small.secondary {
+  background: #0ea5e9;
+  color: #e0f2fe;
+}
+
+.btn-small.danger {
+  background: #ef4444;
+  color: #fee2e2;
+}
+
+.empty-text {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
